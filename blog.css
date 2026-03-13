@@ -1,0 +1,483 @@
+body {
+  background-color: #1a1a1a;
+  color: #f7f7f7;
+  font-family: "DM Serif-Display", serif;
+  overflow-x: hidden;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+/* Global Container Padding */
+.container-xl {
+  padding-left: 1.5rem;
+  padding-right: 1.5rem;
+}
+
+/* --- NAVBAR STYLES --- */
+.navbar {
+  background-color: #000000 !important;
+  padding-top: 1.5rem;
+  padding-bottom: 1.5rem;
+}
+
+.navbar-nav {
+  margin-right: 0 !important;
+}
+
+.navbar-brand {
+  font-size: 1.9rem;
+  font-weight: 500;
+  color: #f7f7f7 !important;
+  font-family: 'DM Serif Display',serif;
+}
+
+.nav-link {
+  color: rgba(255, 255, 255, 0.7) !important;
+  font-size: 0.95rem;
+  font-weight: 300;
+  margin-left: 1.5rem;
+  transition: color 0.3s;
+  font-family: 'Robot Flex',sans-serif;
+}
+
+.nav-link:hover {
+  color: #f7f7f7 !important;
+}
+
+/* CTA Button */
+.btn-monica {
+  background-color: #ff8f00;
+  color: #1a1a1a;
+  font-weight: 500;
+  padding: 0.8rem 1.8rem;
+  border-radius: 0;
+  /* Square button */
+  border: none;
+  transition: none;
+}
+
+.btn-monica:hover,
+.btn-monica:focus,
+.btn-monica:active {
+  background-color: #ff8f00 !important;
+  color: #1a1a1a !important;
+  opacity: 1 !important;
+}
+
+/* Center navbar items and button on small screens */
+@media (max-width: 991px) {
+  .navbar-collapse {
+    text-align: center;
+   
+  }
+
+  .navbar-nav {
+    margin: 0 auto;
+    display: inline-block;
+  
+  }
+
+  .navbar-nav .nav-item {
+    margin: 0.5rem 0;
+
+  }
+
+  .btn-monica {
+    display: block;
+    margin: 1rem auto 0;
+    width: fit-content;
+
+  }
+}
+
+/*PageHeader*/
+.s-pageheader {
+  background-color: #000000;
+  min-height: 300px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding-top: 120px;
+  padding-bottom: 120px;
+  color: #f8f9fa;
+}
+
+.page-title {
+  font-weight: 700;
+  font-size: 4rem;
+  color: #fff;
+}
+
+.page-title__small-type {
+  font-size: 1rem;
+  color: #f5bf23;
+  letter-spacing: 1px;
+}
+
+@media (max-width: 992px) {
+  .page-title {
+    font-size: 2.2rem;
+  }
+
+  .s-pageheader {
+    padding-top: 80px;
+    padding-bottom: 80px;
+  }
+}
+
+
+/**Service grid section*/
+
+.s-services {
+  padding: 6rem 0;
+  background-color: #fff;
+}
+
+.section-header {
+  text-align: center;
+  margin-bottom: 4rem;
+  font-size: 3rem;
+}
+
+.service-title {
+  font-size: 2rem;
+  color: #333;
+  font-weight: 400;
+  font-family: "DM Serif Display", serif;
+}
+
+.section-header p {
+  text-transform: uppercase;
+  color: #e9a156;
+  font-weight: 500;
+  letter-spacing: 1px;
+  font-size: 0.9rem;
+}
+
+.section-header h2 {
+  font-size: 2rem;
+  font-weight: 700;
+  color: #111;
+}
+
+/* ===== Card Styling ===== */
+.service-item {
+  background-color: #fff;
+  padding: 2rem;
+  height: 100%;
+  transition: all 0.3s ease;
+}
+
+.service-title {
+  font-size: 1.8rem;
+  font-weight: 700;
+  margin-bottom: 1rem;
+}
+
+.service-text p {
+  color: #444;
+  font-size: 1.2rem;
+  margin-bottom: 1rem;
+}
+
+/* ===== List Styling ===== */
+.list-services {
+  list-style: none;
+  padding-left: 0;
+  margin: 0;
+}
+
+.list-services li {
+  position: relative;
+  padding-left: 18px;
+  margin-bottom: 6px;
+  color: #222;
+  font-size: 0.95rem;
+}
+
+.list-services li::before {
+  content: "•";
+  position: absolute;
+  left: 0;
+  color: #e9a156;
+  font-size: 1.2rem;
+  line-height: 1;
+}
+
+@media (max-width: 768px) {
+  .section-header h2 {
+    font-size: 1.7rem;
+  }
+
+  .s-services {
+    padding: 3rem 0;
+  }
+}
+
+
+/*CTA Section*/
+.cta-section {
+  background-color: hsla(127, 8%, 14%, 1);
+  /* dark background */
+  color: #fff;
+  /* white text */
+  text-align: center;
+  padding: 200px 20px;
+  min-height: 600px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.cta-container {
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.cta-section h2 {
+  font-size: 3.3rem;
+  font-weight: 700;
+  margin-bottom: 20px;
+}
+
+.cta-section p {
+  font-size: 1.125rem;
+  color: #ccc;
+  margin-bottom: 40px;
+  line-height: 1.6;
+}
+
+.cta-btn {
+  display: inline-block;
+  background-color: hsla(35, 87%, 49%, 1);
+  /* primary color from Monica template */
+  color: hsla(127, 8%, 14%, 1);
+  border-color: hsla(35, 87%, 49%, 1);
+  padding: 15px 30px;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.cta-btn:hover {
+  background-color: hsla(35, 87%, 49%, 1);
+  transform: translateY(-2px);
+  color: #000;
+}
+
+
+/*Footer*/
+.s-footer {
+  background-color: #111;
+  color: #fff;
+  font-family: "Roboto Flex", sans-serif;
+  padding-top: 10rem;
+  padding-bottom: 10rem;
+  position: relative;
+}
+
+.s-footer h3 {
+  font-family: 'DM Serif Display', serif;
+  font-size: 2.5rem;
+  font-weight: 700;
+  margin-bottom: 1.5rem;
+  color: #fff;
+}
+
+.s-footer p {
+  font-size: 1rem;
+  line-height: 2.8;
+  color: #bbb;
+  font-family: "Roboto Flex", sans-serif;
+}
+
+.s-footer a {
+  font-size: 1rem;
+  color: #bbb;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.s-footer a:hover {
+  color: #ff8c00;
+}
+
+.s-footer .link-list li {
+  margin-bottom: 0.5rem;
+}
+
+.s-footer__social {
+  display: flex;
+  gap: 15px;
+  padding-left: 0;
+  list-style: none;
+}
+
+.s-footer__social li a {
+  color: #bbb;
+  font-size: 1.8rem;
+  transition: color 0.3s ease;
+}
+
+.s-footer__social li a:hover {
+  color: #ff8c00;
+}
+
+
+.btn--primary {
+  display: inline-block;
+  padding: 0.9rem 1.8rem;
+  background-color: #ff8c00;
+  color: #ffffff;
+  font-family: "Roboto Flex", sans-serif;
+  font-size: 1rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  border: none;
+  /* rounded like in Monica */
+  letter-spacing: 1px;
+  transition: all 0.3s ease;
+  cursor: pointer;
+}
+
+.btn--primary:hover {
+  background-color: transparent;
+  color: #ff8c00;
+  border: 2px solid #ff8c00;
+  /* border appears on hover */
+  transform: translateY(-3px);
+}
+
+.subscribe-form input.form-control {
+  background-color: transparent;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  color: #fff;
+  padding: 0.8rem 1rem;
+  font-size: 0.95rem;
+  outline: none;
+  transition: all 0.3s ease;
+}
+
+.subscribe-form input.form-control:focus {
+  border-color: #ff8c00;
+  box-shadow: none;
+}
+
+.subscribe-form input::placeholder {
+  color: #fff;
+  /* Makes placeholder text white */
+  opacity: 0.8;
+  /* Slightly transparent for better look */
+}
+
+
+
+.ss-go-top a {
+  font-size: 0.9rem;
+  color: #fff;
+  border-radius: 50px;
+  padding: 0.5rem 1rem;
+  transition: all 0.3s ease;
+  border: 1px solid #ff8f00;
+}
+
+.ss-go-top a:hover {
+  background-color: #ff8c00;
+  color: #fff;
+  text-decoration: none;
+}
+
+
+/* Go to Top Button */
+.ss-go-top {
+  position: absolute;
+  bottom: 30px;
+  right: 30px;
+  margin-right: 70px;
+  z-index: 999;
+  padding-bottom: 140px;
+  padding-right: 70px;
+}
+
+.ss-go-top a {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 55px;
+  height: 55px;
+  border-radius: 50%;
+  color: #fff;
+  text-decoration: none;
+  font-size: 22px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.3);
+  transition: all 0.3s ease;
+}
+
+.ss-go-top a:hover {
+  background-color: #fff;
+  color: #ff8c00;
+  box-shadow: 0 0 25px rgba(255, 140, 0, 0.8);
+  transform: translateY(-4px);
+}
+
+.ss-go-top svg {
+  width: 20px;
+  height: 20px;
+}
+
+@media (max-width: 991px) {
+  .s-footer {
+    padding-left: 1.5rem;
+    padding-right: 1.5rem;
+  }
+}
+
+@media (max-width: 576px) {
+  .s-footer {
+    padding-left: 1rem;
+    padding-right: 1rem;
+  }
+}
+
+
+@media (max-width: 991px) {
+  .ss-go-top {
+    position: absolute;              /* keep it visible on small screens */
+    bottom: 20px;                 /* closer to bottom */
+    right: 20px;                  /* add balanced side space */
+    padding-bottom: 190;
+    padding-right: 30;
+  }
+
+  .ss-go-top a {
+    width: 45px;                  /* slightly smaller button */
+    height: 45px;
+    font-size: 18px;
+    box-shadow: 0 0 8px rgba(0, 0, 0, 0.25);
+  }
+
+  .ss-go-top a:hover {
+    transform: translateY(-3px);
+  }
+}
+
+@media (max-width: 576px) {
+  .ss-go-top {
+    position: absolute;
+    padding-bottom:190px;
+    right: 15px;
+    bottom: 15px;
+    padding-right: 30px;
+  }
+  .ss-go-top a {
+    width: 40px;
+    height: 40px;
+    font-size: 16px;
+  }
+}
+
+
+

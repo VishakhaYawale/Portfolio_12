@@ -1,0 +1,1460 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+
+  <!--Bootstrap 5-->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+
+
+  <!--Social Media Link icon-->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Inter:wght@300;400;500;600&display=swap"
+    rel="stylesheet">
+
+
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM"
+    crossorigin="anonymous"></script>
+
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css">
+
+
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@8/swiper-bundle.min.css" />
+
+  <link href="style.css" rel="stylesheet">
+
+  <title>Vishakha</title>
+
+</head>
+
+<body>
+  <!--Header Section-->
+  <header class="s-header">
+    <div class="container">
+      <nav class="navbar navbar-expand-lg">
+        <a class="navbar-brand" href="index.html">
+          <img src="assets/logo.svg" alt="Monica Logo" class="logo-img">
+        </a>
+
+        <button class="navbar-toggler collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#navMain"
+          aria-controls="navMain" aria-expanded="false" aria-label="Toggle-navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navMain">
+          <ul class="navbar-nav ms-auto text center">
+            <li class="nav-item"><a class="nav-link active" href="index.html">Home</a></li>
+            <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+            <li class="nav-item"><a class="nav-link" href="services.html">Services</a></li>
+            <li class="nav-item"><a class="nav-link" href="blog.html">Journal</a></li>
+            <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+
+            <li class="nav-item mt-3 mt-lg-0">
+              <a class="btn-work d-block mx-auto mx-lg-2" href="contact.html">Let's Work Together</a>
+            </li>
+          </ul>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="hero-container">
+      <div class="hero-text">
+        <h5>Hello,I'm Vishakha</h5>
+        <p>I create marketing <br> stragegies for your <br> business that get <br>results</p>
+        <a href="#portfolio" class="btn-cta">View My Work</a>
+      </div>
+      <div class="hero-image">
+        <img src="/assets/photo.jpg" alt="Monica Designer">
+      </div>
+    </div>
+    <div class="scroll-down">&#x25BC;</div>
+  </section>
+
+  <!--About
+  <section id="about" class="s-about target-section">
+    <div class="container">
+      <div class="row align-items-center">
+
+        
+        <div class="col-lg-6 text-lg-start text-center mb-5 mb-lg-0">
+          <span class="section-label">About</span>
+          <h2 class="display-4">An inspiring headline about yourself.</h2>
+          <a href="#" class="btn btn-outline-light mt-4">More About Me</a>
+
+          <div class="social-icons mt-4">
+            <a href="#" class="me-3"><i class="bi bi-facebook"></i></a>
+            <a href="#" class="me-3"><i class="bi bi-twitter"></i></a>
+            <a href="#" class="me-3"><i class="bi bi-instagram"></i></a>
+            <a href="#" class="me-3"><i class="bi bi-dribbble"></i></a>
+          </div>
+        </div>
+
+        <div class="col-lg-6">
+          <p>
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Repellendus iste ipsam quod repellat. Hic tempora
+            ullam aperiam ipsum optio magni vel inventore voluptatibus nisi maiores laboriosam fuga iure, velit eligendi
+            ab vero minima?
+          </p>
+          <p>
+            Autem tenetur commodi maiores. Lorem ipsum dolor sit, amet consectetur adipisicing elit. Est eligendi fugit,
+            facilis velit reiciendis iure laudantium. Praesentium repellat corrupti dolor sit sint obcaecati. Modi aut
+            quo molestiae a explicabo maiores necessitatibus nemo repellendus architecto? Corrupti numquam ullam
+            nostrum, eveniet at doloribus blanditiis aliquid a est porro aspernatur pariatur culpa soluta nesciunt odio
+            quasi maxime debitis illum.
+          </p>
+
+          <p>
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Repellendus iste ipsam quod repellat. Hic tempora
+            ullam aperiam ipsum optio magni vel inventore voluptatibus nisi maiores laboriosam fuga iure, velit eligendi
+            ab vero minima? Quae ducimus ab dignissimos iure, eos consequatur est deleniti cum id aliquid neque. </p>
+        </div>
+
+      </div>
+    </div>
+  </section>-->
+
+  <!-- About Section -->
+<section id="about" class="s-about target-section">
+  <div class="container">
+    <div class="row align-items-center">
+
+      <!-- Left Column -->
+      <div class="col-lg-6 mb-5 mb-lg-0">
+        <span class="section-label">About</span>
+        <h2 class="about-title">
+          I help ambitious businesses like yours generate more profits by building awareness,
+          driving web traffic, connecting with customers, and growing overall sales.
+        </h2>
+        <a href="about.html" class="btn-about">More About Me</a>
+
+        <div class="social-icons mt-4">
+          <a href="#"><i class="bi bi-facebook"></i></a>
+          <a href="#"><i class="bi bi-twitter"></i></a>
+          <a href="#"><i class="bi bi-instagram"></i></a>
+          <a href="#"><i class="bi bi-dribbble"></i></a>
+        </div>
+      </div>
+
+      <!-- Right Column -->
+      <div class="col-lg-6">
+        <p>
+          Lorem ipsum dolor sit amet consectetur adipisicing elit. Repellendus iste ipsam quod repellat. 
+          Hic tempora ullam aperiam ipsum optio magni vel inventore voluptatibus nisi maiores laboriosam fuga iure, 
+          velit eligendi ab vero minima?
+        </p>
+        <p>
+          Autem tenetur commodi maiores. Lorem ipsum dolor sit amet consectetur adipisicing elit. Est eligendi fugit,
+          facilis velit reiciendis iure laudantium. Praesentium repellat corrupti dolor sit sint obcaecati. Modi aut quo 
+          molestiae a explicabo maiores necessitatibus.
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+  <!--Expertise section-->
+  <section id="expertise" class="py-5 text-white" style="background-color: #fff; font-family: 'Inter', sans-serif;">
+    <div class="container">
+      <div class="row align-items-start">
+
+        <!-- LEFT SIDE -->
+        <div class="col-lg-5 mb-5 mb-lg-0 order-1 order-lg-1">
+          <span class="text-uppercase text-secondary d-block mb-2">Expertise</span>
+          <h2 class="fw-bold display-6" style="font-family: 'DM Serif Display', serif;">My Key Areas of Expertise</h2>
+          <p class="lead mt-3 text-muted">
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Laborum suscipit debitis quam
+            dignissimos veritatis atque pariatur magnam obcaecati fugit reprehenderit vel numquam facere
+            esse est deserunt, perferendis commodi voluptatem similique.
+          </p>
+          <!--<a href="services.html" class="btn btn-outline-dark mt-4">View All Services</a>-->
+        </div>
+
+        <!-- RIGHT SIDE: Stacked Cards -->
+        <div class="col-lg-7 order-2 order-lg-2">
+          <div class="expertise-list d-flex flex-column gap-4">
+
+            <div class="p-4  bg-light">
+              <h4 class="fw-semibold mb-3 text-dark" style="font-family: 'DM Serif Display', serif;">01. Digital
+                Marketing</h4>
+              <p class="text-muted mb-0">
+                Quibusdam quis autem voluptatibus earum vel ex error ea magni. Rerum quam quos. Aut asperiores sit<br>
+                mollitia. Rem neque et voluptatem eos quia sed eligendi et. Eaque velit eligendi ut magnam. Cumque<br>
+                ducimus laborum doloribus facere maxime vel earum quidem enim suscipit.
+              </p>
+            </div>
+
+            <div class="p-4  bg-light">
+              <h4 class="fw-semibold mb-3 text-dark" style="font-family: 'DM Serif Display', serif;">02.Project
+                Management</h4>
+              <p class="text-muted mb-0">
+                Quibusdam quis autem voluptatibus earum vel ex error ea magni. Rerum quam quos. Aut asperiores sit<br>
+                mollitia. Rem neque et voluptatem eos quia sed eligendi et. Eaque velit eligendi ut magnam. Cumque<br>
+                ducimus laborum doloribus facere maxime vel earum quidem enim suscipit.
+              </p>
+            </div>
+
+            <div class="p-4  bg-light">
+              <h4 class="fw-semibold mb-3 text-dark" style="font-family: 'DM Serif Display', serif;"></h4>03.Content
+              Marketing</h4>
+              <p class="text-muted mb-0">
+                Quibusdam quis autem voluptatibus earum vel ex error ea magni. Rerum quam quos. Aut asperiores sit<br>
+                mollitia. Rem neque et voluptatem eos quia sed eligendi et. Eaque velit eligendi ut magnam. Cumque<br>
+                ducimus laborum doloribus facere maxime vel earum quidem enim suscipit.
+              </p>
+            </div>
+
+            <div class="p-4 border  bg-light">
+              <h4 class="fw-semibold mb-3 text-dark" style="font-family: 'DM Serif Display', serif;">04.Research &
+                Discovery</h4>
+              <p class="text-muted mb-0">
+                Quibusdam quis autem voluptatibus earum vel ex error ea magni. Rerum quam quos. Aut asperiores sit<br>
+                mollitia. Rem neque et voluptatem eos quia sed eligendi et. Eaque velit eligendi ut magnam. Cumque<br>
+                ducimus laborum doloribus facere maxime vel earum quidem enim suscipit.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-12 order-3 order-lg-3 mt-4 text-lg-start text-center">
+          <a href="services.html" class="btn btn-outline-dark mt-4">View All Services</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Clients Section -->
+  <section id="clients" class="s-clients py-5">
+    <div class="container">
+
+      <!-- Header + Intro -->
+      <div class="row align-items-start mb-5">
+        <div class="col-lg-6 mb-4 mb-lg-0">
+          <div class="text-pretitle">Clients</div>
+          <h2 class="display-5 fw-semibold">
+            I have had the<br> privilege of working <br> with these incredible <br> brands.
+          </h2>
+        </div>
+        <div class="col-lg-6">
+          <p class="lead">
+            Quibusdam quis autem voluptatibus earum vel ex error ea. Lorem ipsum dolor sit amet consectetur
+            adipisicing elit. Laborum suscipit debitis quam dignissimos veritatis atque pariatur magnam.
+          </p>
+          <p>
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Porro, numquam molestiae vel quaerat quas
+            facilis voluptates rerum aspernatur quam voluptatem ea, vitae illo, omnis minus vero minima maiores
+            quia nihil incidunt provident debitis ab qui quasi.
+          </p>
+        </div>
+      </div>
+
+      <!-- Client Logos -->
+      <!-- Client Logos -->
+      <div class="clients-list mb-5">
+        <div class="clients-grid">
+          <div class="client-item"><img src="/assets/flash (1).svg" alt="Flash"></div>
+          <div class="client-item"><img src="/assets/rise.svg" alt="Rise"></div>
+          <div class="client-item"><img src="/assets/cactus.svg" alt="Cactus"></div>
+          <div class="client-item"><img src="/assets/pinpoint.svg" alt="Pinpoint"></div>
+          <div class="client-item"><img src="/assets/proline.svg" alt="Proline"></div>
+          <div class="client-item"><img src="/assets/vision.svg" alt="Vision"></div>
+          <div class="client-item"><img src="/assets/volume.svg" alt="Volume"></div>
+          <div class="client-item"><img src="/assets/hitech.svg" alt="Hitech"></div>
+          <div class="client-item"><img src="/assets/terra.svg" alt="Terra"></div>
+          <div class="client-item"><img src="/assets/chain.svg" alt="Chain"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!--Testinomial-->
+  <section id="testimonials" class="py-5 bg-light text-dark">
+    <div class="container text-center">
+      <h2 class="mb-5">What Clients Say</h2>
+
+      <div id="testimonialCarousel" class="carousel slide" data-bs-ride="carousel" data-bs-interval="4000">
+        <div class="carousel-inner">
+
+          <!-- Slide 1 -->
+          <div class="carousel-item active">
+            <div class="row g-4 justify-content-center">
+
+              <div class="col-md-4">
+                <div class="p-4   h-100">
+                  <p class="fst-italic mb-4">“Molestiae incidunt consequatur quis ipsa autem nam sit enim magni.
+                    Voluptas tempore rem. Explicabo a quaerat sint autem dolore ducimus ut consequatur neque. Nisi
+                    dolores quaerat fuga rem nihil nostrum. Laudantium quia consequatur molestias.”</p>
+                  <div class="d-flex align-items-center justify-content-center">
+                    <img src="assets/user-01.jpg" alt="John Rockefeller" class="rounded-circle me-3" width="60"
+                      height="60">
+                    <div class="text-start">
+                      <strong>John Rockefeller</strong><br>
+                      <small class="text-muted">Standard Oil Co.</small>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="col-md-4 d-none d-md-block">
+                <div class="p-4   h-100">
+                  <p class="fst-italic mb-4">"Molestiae incidunt consequatur quis ipsa autem nam sit enim magni.
+                    Voluptas tempore rem. Explicabo a quaerat sint autem dolore ducimus ut consequatur neque. Nisi
+                    dolores quaerat fuga rem nihil nostrum. Laudantium quia consequatur molestias."</p>
+                  <div class="d-flex align-items-center justify-content-center">
+                    <img src="assets/user-04.jpg" alt="Andrew Carnegie" class="rounded-circle me-3" width="60"
+                      height="60">
+                    <div class="text-start">
+                      <strong>Andrew Carnegie</strong><br>
+                      <small class="text-muted">Carnegie Steel Co.</small>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="col-md-4 d-none d-md-block">
+                <div class="p-4   h-100">
+                  <p class="fst-italic mb-4">"Molestiae incidunt consequatur quis ipsa autem nam sit enim magni.
+                    Voluptas tempore rem. Explicabo a quaerat sint autem dolore ducimus ut consequatur neque. Nisi
+                    dolores quaerat fuga rem nihil nostrum. Laudantium quia consequatur molestias."</p>
+                  <div class="d-flex align-items-center justify-content-center">
+                    <img src="assets/user-02.jpg" alt="Henry Ford" class="rounded-circle me-3" width="60" height="60">
+                    <div class="text-start">
+                      <strong>Henry Ford</strong><br>
+                      <small class="text-muted">Ford Motor Co.</small>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+            </div>
+          </div>
+
+          <!-- Slide 2 -->
+          <div class="carousel-item">
+            <div class="row g-4 justify-content-center">
+
+              <div class="col-md-4">
+                <div class="p-4   h-100">
+                  <p class="fst-italic mb-4">"Molestiae incidunt consequatur quis ipsa autem nam sit enim magni.
+                    Voluptas tempore rem. Explicabo a quaerat sint autem dolore ducimus ut consequatur neque. Nisi
+                    dolores quaerat fuga rem nihil nostrum. Laudantium quia consequatur molestias."</p>
+                  <div class="d-flex align-items-center justify-content-center">
+                    <img src="assets/user-06.jpg" alt="Thomas Edison" class="rounded-circle me-3" width="60"
+                      height="60">
+                    <div class="text-start">
+                      <strong>Thomas Edison</strong><br>
+                      <small class="text-muted">Edison Electric</small>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- Pagination dots -->
+        <div class="carousel-indicators position-static mt-4">
+          <button type="button" data-bs-target="#testimonialCarousel" data-bs-slide-to="0" class="active"></button>
+          <button type="button" data-bs-target="#testimonialCarousel" data-bs-slide-to="1"></button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="cta" class="cta-section">
+    <div class="cta-container">
+      <h2>Get started with a <br> consultation today.</h2>
+      <p>
+        Lorem ipsum dolor sit, amet consectetur adipisicing elit. Quis rem, esse doloribus sint eaque at debitis enim
+        vitae minus expedita ratione dignissimos sit nostrum optio sequi. Ipsa at beatae quam.
+      </p>
+      <a href="contact.html" class="cta-btn">Let's Work Together</a>
+    </div>
+  </section>
+
+  <!--Journal Section-->
+  <section id="journal" class="journal-section py-5">
+    <div class="container">
+      <!-- Section Header -->
+      <div class="text-center mb-5">
+        <div class="text-pretitle text-uppercase mb-2">Recent Articles</div>
+        <h2 class="display-5 text-white">Latest articles from my blog.</h2>
+      </div>
+
+      <!-- Blog Articles Grid -->
+      <div class="row g-5">
+        <div class="col-12 col-md-6 col-lg-4">
+          <div class="blog-article">
+            <div class="blog-category">Sponsored</div>
+            <h3 class="blog-title">
+              <a href="https://www.dreamhost.com/r.cgi?287326">Need Web Hosting for Your Websites?</a>
+            </h3>
+            <p class="blog-text">
+              Need hosting for your website? We would highly recommend<span class="highlight"> DreamHost</span>. Enjoy
+              100% in-house support,
+              guaranteed performance and uptime, 1-click installs, and a super-intuitive control panel to make managing
+              your websites and projects easy. <span class="highlight">Sign up </span> now to get started.
+            </p>
+          </div>
+        </div>
+
+        <div class="col-12 col-md-6 col-lg-4">
+          <div class="blog-article">
+            <div class="blog-category">Productivity</div>
+            <h3 class="blog-title">
+              <a href="single.html">5 Marketing Productivity Apps for Your Team</a>
+            </h3>
+            <p class="blog-text">
+              Need hosting for your website? We would highly recommend<span class="highlight"> DreamHost</span>. Enjoy
+              100% in-house support,
+              guaranteed performance and uptime, 1-click installs, and a super-intuitive control panel to make managing
+              your websites and projects easy. <span class="highlight">Sign up </span> now to get started.
+            </p>
+          </div>
+        </div>
+
+        <div class="col-12 col-md-6 col-lg-4">
+          <div class="blog-article">
+            <div class="blog-category">SEO</div>
+            <h3 class="blog-title">
+              <a href="single.html">7 SEO Factors to Consider for Better Website Ranking</a>
+            </h3>
+            <p class="blog-text">
+              Need hosting for your website? We would highly recommend<span class="highlight"> DreamHost</span>. Enjoy
+              100% in-house support,
+              guaranteed performance and uptime, 1-click installs, and a super-intuitive control panel to make managing
+              your websites and projects easy. <span class="highlight">Sign up </span> now to get started.
+            </p>
+          </div>
+        </div>
+
+        <div class="col-12 col-md-6 col-lg-4">
+          <div class="blog-article">
+            <div class="blog-category">Productivity</div>
+            <h3 class="blog-title">
+              <a href="single.html">5 Effective Web Design Principles</a>
+            </h3>
+            <p class="blog-text">
+              Need hosting for your website? We would highly recommend<span class="highlight"> DreamHost</span>. Enjoy
+              100% in-house support,
+              guaranteed performance and uptime, 1-click installs, and a super-intuitive control panel to make managing
+              your websites and projects easy. <span class="highlight">Sign up </span> now to get started.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!--Footer-->
+  <footer class="s-footer">
+    <div class="container">
+      <div class="row s-footer__content">
+
+        <!-- About Section -->
+        <div class="col-xl-6 col-lg-6 col-md-12 s-footer__block s-footer__about mb-4">
+          <h3>About Monica</h3>
+          <p>
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptas illum quasi facere libero,
+            fugiat laboriosam possimus reprehenderit eveniet vero voluptatum fugit ad quis veritatis suscipit beatae
+            incidunt perferendis tempore earum hic repellendus quisquam recusandae ipsa id esse. Nobis, aut deleniti.
+            Lorem ipsum dolor sit amet consectetur, adipisicing elit. Facere ratione dignissimos.
+          </p>
+        </div>
+
+        <!-- Site Links -->
+        <div class="col-xl-3 col-lg-6 col-md-12 s-footer__block s-footer__site-links mb-4">
+          <h3>Site Links</h3>
+          <ul class="link-list list-unstyled">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="blog.html">Journal</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li><a href="https://www.dreamhost.com/r.cgi?287326">DreamHost</a></li>
+          </ul>
+        </div>
+
+        <!-- Newsletter 
+        <div class="col-xl-3 col-lg-6 col-md-12 s-footer__block s-footer__newsletter mb-4">
+          <h3>Newsletter</h3>
+          <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Facere ratione dignissimos.</p>
+          <form class="subscribe-form d-flex flex-column" id="mc-form" novalidate>
+            <input type="email" class="form-control mb-2" placeholder="Your Email Address" required>
+            <button type="submit" class="btn btn-warning btn-sm w-100">Subscribe</button>
+          </form>
+        </div>-->
+        <div class="col-xl-3 col-lg-6 col-md-12 s-footer__block s-footer__newsletter mb-4">
+  <h3>Newsletter</h3>
+  <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Facere ratione dignissimos.</p>
+  <form class="subscribe-form" id="mc-form" novalidate>
+    <input type="email" class="form-control mb-3" placeholder="Your Email Address" required>
+    <button type="submit" class="btn btn--primary w-100">Subscribe</button>
+  </form>
+</div>
+
+
+      </div> <!-- End row -->
+
+      <!-- Bottom Row: Social + Copyright -->
+      <div class="row s-footer__bottom align-items-center mt-4">
+        <div class="col-xl-6 col-lg-12 mb-3">
+          <ul class="s-footer__social list-inline mb-0">
+            <li class="list-inline-item"><a href="#"><i class="bi bi-facebook"></i></a></li>
+            <li class="list-inline-item"><a href="#"><i class="bi bi-twitter"></i></a></li>
+            <li class="list-inline-item"><a href="#"><i class="bi bi-instagram"></i></a></li>
+            <li class="list-inline-item"><a href="#"><i class="bi bi-dribbble"></i></a></li>
+          </ul>
+        </div>
+        <div class="col-xl-6 col-lg-12 text-xl-center text-lg-start">
+          <p class="mb-0">
+            © Copyright Monica 2022 <br>| Design by <a href="https://www.styleshout.com/">StyleShout</a> | Distribution by
+            <a href="https://themewagon.com">ThemeWagon</a>
+          </p>
+        </div>
+      </div>
+
+      <!-- Go Top -->
+      <div class="ss-go-top">
+        <a href="#top" title="Back to Top"><i class="bi bi-arrow-up"></i></a>
+      </div>
+
+    </div>
+  </footer>
+
+
+</body>
+
+</html>
+
+
+
+
+
+
+
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html{
+  scroll-behavior: smooth;
+}
+
+/* Body style */
+body {
+  background-color: #0d0f0e;
+  color: #fff;
+  font-family:  "DM Serif Display", serif;
+  overflow-x: hidden;
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+/* Header
+.s-header {
+  background-color: #111;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+  transition: background 0.3s
+}
+*/
+.s-header {
+  position: fixed;
+  width: 100%;
+  top: 0;
+  z-index: 999;
+  padding: 20px 0;
+  transition: all 0.3s ease;
+  background: transparent;
+}
+
+.s-header.scrolled {
+  background: rgba(0, 0, 0, 0.9);
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.3);
+}
+
+/* Navbar 
+.navbar {
+  padding: 15px 0;
+}
+
+
+.logo-img {
+  height: 40px;
+  width: auto;
+}*/
+
+/* Navbar links */
+.navbar .nav-link {
+  color: rgba(255, 255, 255, 0.8);
+  text-transform: uppercase;
+  font-size: 0.9rem;
+  letter-spacing: 1px;
+  margin: 0 18px;
+  transition: color 0.3s;
+}
+
+.navbar .nav-link:hover,
+.navbar .nav-link.active {
+  color: #ff8c00;
+}
+
+/* Work Together button */
+.btn-work {
+  background-color: #ff8c00;
+  color: #fff;
+  padding: 12px 28px;
+  border-radius: 50px;
+  font-weight: 600;
+  font-size: 0.085rem;
+  transition: all 0.3s ease;
+  text-transform: uppercase;
+
+}
+
+.btn-work:hover {
+  background: transparent;
+  border: 2px solid #ff8c;
+  color: #ff8c00;
+}
+
+/* Mobile menu button */
+.navbar-toggler {
+  border: none;
+  padding: 6px 10px;
+  border-radius: 4px;
+  background: transparent;
+  outline: none;
+}
+
+.navbar-toggler-icon {
+  width: 24px;
+  height: 24px;
+  display: inline-block;
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: 100%;
+  transition: transform 0.3s ease;
+}
+
+/* Hamburger icon (white) */
+.navbar-toggler:not(.collapsed) .navbar-toggler-icon {
+  background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3e%3cpath stroke='rgba(255,255,255,1)' stroke-width='2' stroke-linecap='round' d='M4 4l22 22M26 4L4 26'/%3e%3c/svg%3e");
+}
+
+.navbar-toggler:not(.collapsed) .navbar-toggler-icon {
+  background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3e%3cpath stroke='rgba(255,255,255,1)' stroke-width='2' stroke-linecap='round' d='M4 4l22 22M26 4L4 26'/%3e%3c/svg%3e");
+}
+
+/*Hero*/
+/* Hero Section */
+.hero {
+  min-height: 100vh;
+  background-color: #0d0f0e;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  overflow: hidden;
+  padding: 60px 0;
+  color: #fff;
+}
+
+/* Flex container for layout */
+.hero-container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  max-width: 1200px;
+  flex-wrap: wrap;
+  width: 100%;
+  margin: auto;
+  gap: 50px;
+}
+
+/* Text Section */
+.hero-text {
+  flex: 1;
+  max-width: 550px;
+  animation: fadeUp 1.5s ease forwards;
+  opacity: 0;
+}
+
+.hero-text h5 {
+  font-size:1.2rem;
+  font-weight: 700;
+  margin-bottom: 20px;
+  line-height: 1.2;
+}
+
+.hero-text p {
+  font-size: 4rem;
+  margin-bottom: 30px;
+  color: #ccc;
+  line-height: 1.6;
+}
+
+.btn-cta {
+  background-color: #f5bf23;
+  color: #111;
+  padding: 12px 30px;
+  border-radius: 25px;
+  text-decoration: none;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.btn-cta:hover {
+  background-color: #d9a918;
+
+}
+
+/* Image Section */
+.hero-image {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  animation: fadeUp 1.8s ease forwards;
+  opacity: 0;
+}
+
+.hero-image img {
+  width: 100%;
+  max-width: 450px;
+  border-radius: 20px;
+  object-fit: cover;
+}
+
+/* Scroll Down Arrow */
+.scroll-down {
+  position: absolute;
+  bottom: 40px;
+  left: 50%;
+  font-size: 2rem;
+  transform: translateY(-50%);
+  color: #f5bf23;
+  animation: bounce 2s infinite;
+  cursor: pointer;
+}
+
+.scroll-down:hover {
+  transform: translateY(-10px);
+  transition: transform 0.3s ease;
+}
+
+/* Animations */
+@keyframes fadeUp {
+  0% {
+    opacity: 0;
+    transform: translateY(40px);
+  }
+
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+
+@keyframes bounce {
+
+  0%,20%,50%,80%,100% {
+    transform: translateY(0);
+  }
+
+  40% {
+    transform: translateY(-15px);
+  }
+
+  60% {
+    transform: translateY(-7px);
+  }
+}
+
+/* Responsive (Stack layout on mobile) */
+@media (max-width: 992px) {
+  .hero-container {
+    flex-direction: column;
+    text-align: center;
+    gap: 40px;
+  }
+
+  .hero-text {
+    order: 1;
+  }
+
+  .hero-image {
+    order: 2;
+    justify-content: center;
+  }
+
+  .hero-text h1 {
+    font-size: 2.2rem;
+  }
+
+  .hero-text p {
+    font-size: 1rem;
+  }
+
+  .btn-cta {
+    padding: 12px 28px;
+  }
+}
+
+@keyframes fadeUp {
+  0% {
+    opacity: 0;
+    transform: translateY(40px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/*About*/
+
+.s-about {
+  padding: 80px 0;
+}
+.s-about .section-label {
+  font-size: 0.9rem;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  color: #999;
+  display: block;
+  margin-bottom: 10px;
+}
+
+
+.s-about h2 {
+  font-size: 2.8rem;
+  font-weight: 700;
+  margin-bottom: 20px;
+  color: #fff;
+}
+
+.s-about .lead {
+  font-size: 1.1rem;
+  line-height: 1.8;
+  color: #555;
+}
+
+.more-about h5 {
+  font-size: 1.2rem;
+  font-weight: 600;
+  margin-bottom: 10px;
+  color: #333;
+}
+
+.more-about p {
+  font-size: 1.5rem;
+  line-height: 1.7;
+  color: #666;
+}
+
+.s-about .btn{
+  display: inline-block;
+  margin-top: 20px;
+}
+
+.social-icons{
+  display: flex;
+  gap: 15px;
+  margin-top: 20px;
+}
+
+.social-icons a {
+  font-size: 1.3rem;
+  color: #555;
+  transition: color 0.3s;
+}
+
+.social-icons a:hover {
+  color: #007bff;
+}
+
+/* ---------- Media Queries ---------- */
+
+/* For screens smaller than 992px */
+@media (max-width: 991px) {
+  /* Center content */
+  .s-about .col-lg-6 {
+    text-align: center !important;
+  }
+
+  /* Move "More About Me" button below all paragraphs */
+  .s-about .btn {
+    display: block;
+    margin: 20px auto 30px auto;
+  }
+
+  /* Social icons below button */
+  .s-about .social-icons {
+    margin-top: 20px;
+    justify-content: center;
+  }
+}
+
+/* Tablets & mobile screens */
+@media (max-width: 767px) {
+  .s-about h2 {
+    font-size: 2rem;
+  }
+
+  .s-about p {
+    font-size: 0.95rem;
+  }
+
+  .social-icons a {
+    font-size: 1.3rem;
+    margin-right: 12px;
+  }
+}
+
+/* Very small screens */
+@media (max-width: 575px) {
+  .s-about {
+    padding: 50px 15px;
+  }
+
+  .s-about h2 {
+    font-size: 1.8rem;
+  }
+
+  .s-about p {
+    font-size: 0.9rem;
+  }
+
+  .social-icons a {
+    font-size: 1.2rem;
+    margin-right: 10px;
+  }
+}
+
+
+/*Expertise Section*/
+
+#expertise {
+  background-color: #fff;
+}
+
+#expertise h2 {
+  color: black;
+  font-family: 'DM Serif Display', serif;
+}
+
+#expertise p.lead {
+  color: #bbb;
+}
+
+#expertise .bg-dark {
+  background-color: #121212 !important;
+  transition: transform 0.3s ease, background-color 0.3s ease;
+}
+
+#expertise .bg-dark:hover {
+  background-color: #1e1e1e !important;
+  transform: translateY(-5px);
+}
+
+#expertise .btn-outline-dark:hover {
+  background-color: #fff;
+  color: #000;
+}
+
+/* MEDIA QUERY for smaller screens */
+@media (max-width: 991px) {
+  #expertise .row {
+    flex-direction: column;
+  }
+
+  #expertise .col-lg-5,
+  #expertise .col-lg-7 {
+    width: 100%;
+  }
+
+  #expertise .expertise-list {
+    gap: 2rem;
+  }
+}
+
+/*Client*/
+
+.s-clients {
+  background-color: wheat;
+  color: #000;
+}
+
+.text-pretitle {
+  text-transform: uppercase;
+  color: #050505;
+  letter-spacing: 5px;
+  font-size: 0.9rem;
+}
+.s-clients p{
+  font-size: 1.9rem;
+  line-height: 1.8;
+  color: #666;
+
+}
+
+/*grid*/
+
+.clients-list {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  margin-top: 3rem;
+}
+
+.clients-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  width: 100%;
+  max-width: 1300px;
+  margin: 0 auto;
+  border-collapse: collapse;
+}
+
+.client-item{
+  display: flex;
+ /* flex: 1 0 25%;*/ 
+  justify-content: center;
+  align-items: center;
+  padding: 2rem;
+  border: 1px solid rgba(0, 0, 0, 0.1);
+  /*border-radius: 12px;*/
+  transition: transform 0.3s ease,border-color 0.3s ease,background-color 0.3s ease;
+  background-color: rgba(255,255,255,0.02);
+   box-sizing: border-box;
+   /* margin: -1px 0 0 -1px; */
+   margin: 0;
+}
+
+.client-item{
+  margin-left: -1px;
+  margin-top: -1px;
+}
+
+.client-item:first-child{
+  margin-left: 0;
+  margin-top: 0;
+}
+
+.client-item img {
+  width: 100%;
+  max-width: 180px;
+  opacity: 0.8;
+  transition: transform 0.3s ease;
+}
+
+
+.client-item:hover {
+  transform: translateY(-5px);
+  border-color: rgba(40, 36, 36, 0.3);
+  background-color: rgb(248, 196, 100);
+}
+
+.client-item:hover img {
+  opacity: 1;
+  transform: scale(1.05);
+}
+
+
+@media (max-width: 992px) {
+  .clients-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+  .client-item:not(:nth-child(3n+1)) {
+    margin-left: -1px;
+  }
+  .client-item:nth-child(n+4) {
+    margin-top: -1px;
+  }
+}
+
+@media (max-width: 768px) {
+  .clients-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .client-item:not(:nth-child(2n+1)) {
+    margin-left: -1px;
+  }
+  .client-item:nth-child(n+3) {
+    margin-top: -1px;
+  }
+
+}
+
+@media (max-width: 576px) {
+  .clients-grid {
+    grid-template-columns: 1fr;
+  }
+  .client-item {
+    margin: 0;
+  }
+}
+
+/*Testinomial*/
+
+#testimonials {
+  background-color: #0b0b0b;
+  color: #fff;
+}
+
+#testimonials h2 {
+  font-weight: 700;
+  font-size: 2rem;
+  letter-spacing: 1px;
+}
+
+#testimonials .carousel-item p {
+  font-style: italic;
+  color: #000;
+  line-height: 1.6;
+}
+
+#testimonials .carousel-item .p-4 {
+  transition: all 0.4s ease;
+}
+
+#testimonials .carousel-item .p-4:hover {
+  transform: translateY(-5px);
+  border-color: rgba(255, 255, 255, 0.4);
+}
+
+#testimonials img {
+  border-radius: 50%;
+  border: 2px solid rgba(255, 255, 255, 0.2);
+}
+
+.carousel-indicators [data-bs-target] {
+  background-color: #fff;
+  opacity: 0.3;
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  margin: 0 5px;
+  transition: opacity 0.3s ease;
+}
+
+.carousel-indicators .active {
+  opacity: 1;
+}
+
+@media (max-width: 768px) {
+  #testimonials h2 {
+    font-size: 1.6rem;
+  }
+}
+
+/*CTA Section*/
+.cta-section {
+  background-color: rgb(29, 41, 29); /* dark background */
+  color: #fff; /* white text */
+  text-align: center;
+  padding: 200px 20px;
+  min-height: 600px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.cta-container {
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.cta-section h2 {
+  font-size: 3.3rem;
+  font-weight: 700;
+  margin-bottom: 20px;
+}
+
+.cta-section p {
+  font-size: 1.125rem;
+  color: #ccc;
+  margin-bottom: 40px;
+  line-height: 1.6;
+}
+
+.cta-btn {
+  display: inline-block;
+  background-color: rgb(90, 90, 17); /* primary color from Monica template */
+  color: #fff;
+  padding: 15px 30px;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.cta-btn:hover {
+  background-color: #ff4b4b;
+  transform: translateY(-2px);
+}
+
+
+/*Journal Section*/
+.journal-section {
+  background-color: #111; /* dark background like original site */
+  color: #fff;
+}
+
+.text-pretitle {
+  color: #ff8c00; /* orange */
+  font-size: 1rem;
+  font-weight: 500;
+  letter-spacing: 1px;
+  margin-bottom: 0.5rem;
+}
+
+.journal-section h2{
+  font-family: "Merriweather",serif;
+  font-size: 2.5rem;
+  font-weight: 700;
+  line-height: 1.3;
+  margin-bottom: 2rem;
+  color: #fff;
+}
+
+.blog-category .blog-title h3{
+  font-family: "Roboto Flex",serif;
+  font-size: 3.5rem;
+  font-weight: 700;
+  line-height: 1.3;
+}
+
+.blog-title p{
+  font-family: "Merriweather",serif;
+  font-size: 1.5rem;
+  font-weight: 500;
+  line-height: 1.3;
+}
+
+.blog-article {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.blog-category {
+  color: #ff8c00;
+  font-weight: 600;
+  font-size: 0.875rem;
+  text-transform: uppercase;
+}
+
+.blog-title {
+  font-family: "Merriweather", serif;
+  font-size: 1.25rem;
+  font-weight: 700;
+  margin-bottom: 0.5rem;
+}
+
+.blog-title a {
+  color: #fff;
+  text-decoration: none;
+}
+
+.blog-title a:hover {
+  color: #ff8c00;
+}
+
+.blog-text {
+  font-family: "Roboto Flex",sans-serif;
+  color: #bbb;
+  font-size: 1rem;
+  line-height: 1.6;
+
+}
+
+.highlight {
+  color: #ff8c00;
+  font-weight: 600;
+}
+
+/*Footer*/
+.s-footer {
+  background-color: #111;
+  color: #fff;
+  font-family: "Roboto Flex", sans-serif;
+  padding-top: 5rem;
+  padding-bottom: 2rem;
+}
+
+.s-footer h3 {
+  font-family: "Merriweather", serif;
+  font-size: 2.5rem;
+  font-weight: 700;
+  margin-bottom: 1.5rem;
+  color: #fff;
+}
+
+.s-footer p {
+  font-size: 1rem;
+  line-height: 1.8;
+  color: #bbb;
+}
+
+.s-footer a {
+  font-size: 1rem;
+  color: #bbb;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.s-footer a:hover {
+  color: #ff8c00;
+}
+
+.s-footer .link-list li {
+  margin-bottom: 0.5rem;
+}
+
+.s-footer__social {
+  display: flex;
+  gap: 15px;
+  padding-left: 0;
+  list-style: none;
+}
+
+.s-footer__social li a {
+  color: #bbb;
+  font-size: 1.8rem;
+  transition: color 0.3s ease;
+}
+
+.s-footer__social li a:hover {
+  color: #ff8c00;
+}
+
+/*
+.s-footer .btn-warning {
+  background-color: #ff8c00;
+  border-color: #ff8c00;
+  border-radius: 0.05rem;
+  transition: all 0.3s ease;
+
+}
+
+.s-footer .btn-warning:hover {
+  background-color: #e67e00;
+  border-color: #e67e00;
+
+}*/
+
+.btn--primary {
+  display: inline-block;
+  padding: 0.9rem 1.8rem;
+  background-color: #ff8c00;
+  color: #ffffff;
+  font-family: "Roboto Flex", sans-serif;
+  font-size: 1rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  border: none;
+  border-radius: 2rem;        /* rounded like in Monica */
+  letter-spacing: 1px;
+  transition: all 0.3s ease;
+  cursor: pointer;
+}
+
+.btn--primary:hover {
+  background-color: transparent;
+  color: #ff8c00;
+  border: 2px solid #ff8c00;  /* border appears on hover */
+  transform: translateY(-3px);
+}
+
+.subscribe-form input.form-control {
+  background-color: transparent;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  color: #fff;
+  border-radius: 2rem;
+  padding: 0.8rem 1rem;
+  font-size: 0.95rem;
+  outline: none;
+  transition: all 0.3s ease;
+}
+
+
+.subscribe-form input.form-control:focus {
+  border-color: #ff8c00;
+  box-shadow: none;
+}
+
+
+
+.ss-go-top a {
+  font-size: 0.9rem;
+  color: #fff;
+  border-radius: 50px;
+  padding: 0.5rem 1rem;
+  transition: all 0.3s ease;
+}
+
+.ss-go-top a:hover {
+  background-color: #ff8c00;
+  color: #fff;
+  text-decoration: none;
+}
+
+
+/* Go to Top Button */
+.ss-go-top {
+  position: fixed;
+  bottom: 30px;
+  right: 30px;
+  z-index: 999;
+}
+
+.ss-go-top a {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 55px;
+  height: 55px;
+  border-radius: 50%;
+  background-color: #ff8c00;
+  color: #fff;
+  text-decoration: none;
+  font-size: 22px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.3);
+  transition: all 0.3s ease;
+}
+
+.ss-go-top a:hover {
+  background-color: #fff;
+  color: #ff8c00;
+  box-shadow: 0 0 25px rgba(255,140,0,0.8);
+  transform: translateY(-4px);
+}
+
+.ss-go-top svg {
+  width: 20px;
+  height: 20px;
+}
+

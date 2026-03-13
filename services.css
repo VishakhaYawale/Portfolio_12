@@ -1,0 +1,682 @@
+body {
+   background-color: #1a1a1a;
+   color: #f7f7f7;
+  font-family: "DM-Serif Display",serif;
+   overflow-x: hidden;
+ }
+ html{
+  scroll-behavior: smooth;
+ }
+
+ /* Global Container Padding */
+ .container-xl {
+   padding-left: 1.5rem;
+   padding-right: 1.5rem;
+ }
+
+ /* --- NAVBAR STYLES --- */
+ .navbar {
+   background-color: #000000 !important;
+   padding-top: 1.5rem;
+   padding-bottom: 1.5rem;
+ }
+
+ .navbar-nav {
+   margin-right: 0 !important;
+ }
+
+ .navbar-brand {
+   font-size: 1.9rem;
+   font-weight: 500;
+   color: #f7f7f7 !important;
+   font-family: 'DM Serif Display',serif;
+   
+ }
+
+ .nav-link {
+   color: rgba(255, 255, 255, 0.7) !important;
+   font-size: 0.95rem;
+   font-weight: 300;
+   margin-left: 1.5rem;
+   transition: color 0.3s;
+   font-family: 'Robot Flex',sans-serif;
+ }
+
+ .nav-link:hover {
+   color: #f7f7f7 !important;
+ }
+
+ /* CTA Button */
+ .btn-monica {
+   background-color: #ff8f00;
+   color: #1a1a1a;
+   font-weight: 500;
+   padding: 0.8rem 1.8rem;
+   border-radius: 0;
+   border: none;
+   transition: none;
+ }
+
+ .btn-monica:hover,
+.btn-monica:focus,
+.btn-monica:active {
+  background-color: #ff8f00 !important;
+  color: #1a1a1a !important;
+  opacity: 1 !important;
+}
+
+/* Center navbar items and button on small screens */
+@media (max-width: 991px) {
+  .navbar-collapse {
+    text-align: center;
+   
+  }
+
+  .navbar-nav {
+    margin: 0 auto;
+    display: inline-block;
+  
+  }
+
+  .navbar-nav .nav-item {
+    margin: 0.5rem 0;
+
+  }
+
+  .btn-monica {
+    display: block;
+    margin: 1rem auto 0;
+    width: fit-content;
+
+  }
+}
+
+/*PageHeader*/
+
+.s-pageheader {
+  background-color:  #000000 ; 
+  min-height: 300px; 
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding-top: 120px;
+  padding-bottom: 120px;
+  color: #f8f9fa;
+}
+
+.page-title {
+  font-weight: 700;
+  font-size: 4rem;
+  color: #fff;
+}
+
+.page-title__small-type {
+  font-size: 1rem;
+  color: #f5bf23;
+  letter-spacing: 1px;
+}
+
+@media (max-width: 992px) {
+  .page-title {
+    font-size: 2.2rem;
+  }
+  .s-pageheader {
+    padding-top: 80px;
+    padding-bottom: 80px;
+  }
+}
+
+ .pageintro {
+       background-color: #ffffff;
+      color: #111;
+     padding-top: 120px;
+     /* matches top spacing of original site */
+     padding-bottom: 120px;
+     /* bottom spacing like original site */
+ }
+
+ .pageintro h2 {
+     font-weight: 700;
+     font-size: 4rem;
+     /* adjust to match Monica display size */
+     color: #111;
+     margin-bottom: 1.5rem;
+ }
+
+ .pageintro p {
+     font-size: 1.5rem;
+     color: #555;
+     line-height: 1.7;
+ }
+
+ /* Responsive adjustments */
+ @media (max-width: 992px) {
+     .pageintro {
+         padding-top: 80px;
+         padding-bottom: 80px;
+     }
+
+     .pageintro h2 {
+         font-size: 2rem;
+     }
+
+     .pageintro p {
+         font-size: 0.95rem;
+     }
+ }
+
+ /*Project*/
+
+ #projects {
+  background-color: #fff;
+  font-family:'DM Serif Display',serif;
+  color: #000;
+  
+}
+.section-title {
+  color: #000;
+  font-family: 'DM Serif Display',serif;
+  font-size: 2.2rem;
+  font-weight: 700;
+  letter-spacing: 1px;
+  padding-top: 0px;
+}
+
+#projects .text-muted {
+  font-weight: 700;
+  font-size: 2rem;
+  letter-spacing: 1px;
+  color: #000;
+  font-family: 'Robot Flex',sans-serif;
+}
+
+.project-card {
+  position: relative;
+  overflow: hidden;
+  border-radius: 15px;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  
+}
+
+.project-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+}
+
+.project-img {
+  position: relative;
+  text-decoration: none;
+  color: inherit;
+}
+
+.project-img img {
+  width: 100%;
+  height: 250px;
+  object-fit: cover;
+  transition: transform 0.4s ease;
+}
+
+.project-card:hover .project-img img {
+  transform: scale(1.05);
+  text-decoration: none;
+}
+
+.project-link,
+.project-link *,
+.project-link:focus,
+.project-link:hover,
+.project-link:active,
+.project-link:visited {
+  text-decoration: none !important;
+  color: inherit !important;
+  outline: none !important;
+}
+
+
+.project-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.55);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  opacity: 0;
+  color: #fff;
+  font-weight: 600;
+  letter-spacing: 1px;
+  font-size: 1rem;
+  transition: opacity 0.3s ease;
+}
+
+.project-link,
+.project-link * {
+  text-decoration: none !important; /* remove underline from link and all its children */
+  color: inherit;                    /* use colors from parent elements */
+}
+
+
+.project-card:hover .project-overlay {
+  opacity: 1;
+}
+
+.project-content {
+  padding: 20px;
+  background-color: #fff;
+ 
+}
+
+.project-content h5 {
+  margin-bottom: 10px;
+  font-weight: 700;
+  color: #222;
+}
+
+.project-content p {
+  color: #000;
+  font-family: 'Robot Flex',sans-serif;
+  font-size: 0.95rem;
+}
+
+
+/*Testinomial*/
+
+#testimonials {
+  background-color: #0b0b0b;
+  color: #fff;
+}
+
+#testimonials h2 {
+  font-weight: 700;
+  font-size: 2rem;
+  letter-spacing: 1px;
+}
+
+#testimonials .carousel-item p {
+  font-style: italic;
+  color: #000;
+  line-height: 1.6;
+}
+
+#testimonials .carousel-item .p-4 {
+  transition: all 0.4s ease;
+}
+
+#testimonials .carousel-item .p-4:hover {
+  transform: translateY(-5px);
+  border-color: rgba(255, 255, 255, 0.4);
+}
+
+#testimonials img {
+  border-radius: 50%;
+  border: 2px solid rgba(255, 255, 255, 0.2);
+}
+
+.carousel-indicators [data-bs-target] {
+  background-color: #fff;
+  opacity: 0.3;
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  margin: 0 5px;
+  transition: opacity 0.3s ease;
+}
+
+.carousel-indicators .active {
+  opacity: 1;
+}
+
+@media (max-width: 768px) {
+  #testimonials h2 {
+    font-size: 1.6rem;
+  }
+}
+
+ /*CTA Section*/
+ .cta-section {
+   background-color: hsla(127, 8%, 14%, 1);
+   /* dark background */
+   color: #fff;
+   /* white text */
+   text-align: center;
+   padding: 200px 20px;
+   min-height: 600px;
+   display: flex;
+   align-items: center;
+   justify-content: center;
+ }
+
+ .cta-container {
+   max-width: 800px;
+   margin: 0 auto;
+ }
+
+ .cta-section h2 {
+   font-size: 3.3rem;
+   font-weight: 700;
+   margin-bottom: 20px;
+ }
+
+ .cta-section p {
+   font-size: 1.125rem;
+   color: #ccc;
+   margin-bottom: 40px;
+   line-height: 1.6;
+ }
+
+ .cta-btn {
+   display: inline-block;
+   background-color: hsla(35, 87%, 49%, 1);
+   /* primary color from Monica template */
+   color:hsla(127, 8%, 14%, 1) ;
+   border-color:hsla(35, 87%, 49%, 1) ;
+   padding: 15px 30px;
+   border-radius: 8px;
+   text-decoration: none;
+   font-weight: 600;
+   transition: all 0.3s ease;
+ }
+
+ .cta-btn:hover {
+   background-color: hsla(35, 87%, 49%, 1);
+   transform: translateY(-2px);
+   color: #000;
+ }
+
+
+ /*Journal Section*/
+ .journal-section {
+   background-color: #111;
+   /* dark background like original site */
+   color: #fff;
+ }
+
+ .text-pretitle {
+   color: #ff8c00;
+   /* orange */
+   font-size: 1rem;
+   font-weight: 500;
+   letter-spacing: 1px;
+   margin-bottom: 0.5rem;
+ }
+
+ .journal-section h2 {
+   font-family: 'DM Serif Display', serif;
+   font-size: 3.5rem;
+   font-weight: 700;
+   line-height: 1.3;
+   margin-bottom: 2rem;
+   color: #fff;
+ }
+
+ .blog-category .blog-title h3 {
+   font-family: 'DM Serif Display', serif;
+   font-size: 3.5rem;
+   font-weight: 700;
+   line-height: 1.3;
+ }
+
+ .blog-title p {
+   font-family: "Roboto Flex", serif;
+   font-size: 1.5rem;
+   font-weight: 500;
+   line-height: 1.3;
+ }
+
+ .blog-article {
+   display: flex;
+   flex-direction: column;
+   gap: 1rem;
+ }
+
+ .blog-category {
+   color: #ff8c00;
+   font-weight: 600;
+   font-size: 0.875rem;
+   text-transform: uppercase;
+ }
+
+ .blog-title {
+   font-family: "Merriweather", serif;
+   font-size: 1.25rem;
+   font-weight: 700;
+   margin-bottom: 0.5rem;
+ }
+
+ .blog-title a {
+   color: #fff;
+   text-decoration: none;
+ }
+
+ .blog-title a:hover {
+   color: #ff8c00;
+ }
+
+ .blog-text {
+   font-family: "Roboto Flex", sans-serif;
+   color: #bbb;
+   font-size: 1rem;
+   line-height: 1.6;
+
+ }
+
+ .highlight {
+   color: #ff8c00;
+   font-weight: 600;
+ }
+
+ @media(max-width:991px){
+  /* JOURNAL SECTION */
+  .journal-section {
+    padding-left: 1.7rem;
+    padding-right: 1.7rem;
+    padding-top: 3rem;
+    padding-bottom: 3rem;
+    text-align: center;
+  }
+
+  .journal-section h2 {
+    font-size: 2.2rem;
+    line-height: 1.3;
+    margin-bottom: 2rem;
+  }
+
+  .journal-section .text-pretitle {
+    font-size: 0.9rem;
+    letter-spacing: 2px;
+  }
+
+  .blog-article {
+    text-align: left;
+    padding: 1.5rem;
+    background-color: #1a1a1a;
+    border: none;
+    background: none;
+    box-shadow: none;
+  }
+
+  .blog-title {
+    font-size: 1.15rem;
+  }
+
+  .blog-text {
+    font-size: 0.95rem;
+    line-height: 1.6;
+  }
+ }
+
+ /*Footer*/
+ .s-footer {
+   background-color: #111;
+   color: #fff;
+   font-family: "Roboto Flex", sans-serif;
+   padding-top: 10rem;
+   padding-bottom: 10rem;
+   position:relative;
+ }
+
+ .s-footer h3 {
+   font-family: 'DM Serif Display', serif;
+   font-size: 2.5rem;
+   font-weight: 700;
+   margin-bottom: 1.5rem;
+   color: #fff;
+ }
+
+ .s-footer p {
+   font-size: 1rem;
+   line-height: 2.8;
+   color: #bbb;
+   font-family:  "Roboto Flex", sans-serif;
+ }
+
+ .s-footer a {
+   font-size: 1rem;
+   color: #bbb;
+   text-decoration: none;
+   transition: color 0.3s ease;
+ }
+
+ .s-footer a:hover {
+   color: #ff8c00;
+ }
+
+ .s-footer .link-list li {
+   margin-bottom: 0.5rem;
+ }
+
+ .s-footer__social {
+   display: flex;
+   gap: 15px;
+   padding-left: 0;
+   list-style: none;
+ }
+
+ .s-footer__social li a {
+   color: #bbb;
+   font-size: 1.8rem;
+   transition: color 0.3s ease;
+ }
+
+ .s-footer__social li a:hover {
+   color: #ff8c00;
+ }
+
+
+ .btn--primary {
+   display: inline-block;
+   padding: 0.9rem 1.8rem;
+   background-color: #ff8c00;
+   color: #ffffff;
+   font-family: "Roboto Flex", sans-serif;
+   font-size: 1rem;
+   font-weight: 600;
+   text-transform: uppercase;
+   border: none;
+   /* rounded like in Monica */
+   letter-spacing: 1px;
+   transition: all 0.3s ease;
+   cursor: pointer;
+ }
+
+ .btn--primary:hover {
+   background-color: transparent;
+   color: #ff8c00;
+   border: 2px solid #ff8c00;
+   /* border appears on hover */
+   transform: translateY(-3px);
+ }
+
+ .subscribe-form input.form-control {
+   background-color: transparent;
+   border: 1px solid rgba(255, 255, 255, 0.2);
+   color: #fff;
+   padding: 0.8rem 1rem;
+   font-size: 0.95rem;
+   outline: none;
+   transition: all 0.3s ease;
+ }
+
+
+ .subscribe-form input.form-control:focus {
+   border-color: #ff8c00;
+   box-shadow: none;
+ }
+
+.subscribe-form input::placeholder {
+  color: #fff; /* Makes placeholder text white */
+  opacity: 0.8; /* Slightly transparent for better look */
+}
+
+
+
+ .ss-go-top a {
+   font-size: 0.9rem;
+   color: #fff;
+   border-radius: 50px;
+   padding: 0.5rem 1rem;
+   transition: all 0.3s ease;
+   border: 1px solid #ff8f00;
+
+ }
+
+ .ss-go-top a:hover {
+   background-color: #ff8c00;
+   color: #fff;
+   text-decoration: none;
+ }
+
+
+ /* Go to Top Button */
+ .ss-go-top {
+  position: absolute;
+   bottom: 30px;
+   right: 30px;
+   z-index: 999;
+     padding-bottom: 140px;
+   padding-right: 70px;
+ }
+
+ .ss-go-top a {
+   display: flex;
+   align-items: center;
+   justify-content: center;
+   width: 55px;
+   height: 55px;
+   border-radius: 50%;
+   color: #fff;
+   text-decoration: none;
+   font-size: 22px;
+   box-shadow: 0 0 10px rgba(0, 0, 0, 0.3);
+   transition: all 0.3s ease;
+ }
+
+ .ss-go-top a:hover {
+  
+   transform: translateY(-4px);
+ }
+
+ .ss-go-top svg {
+   width: 20px;
+   height: 20px;
+ }
+
+ @media (max-width: 991px) {
+  .s-footer {
+    padding-left: 1.7rem;
+    padding-right: 1.7rem;
+  }
+}
+
+@media (max-width: 576px) {
+  .s-footer {
+    padding-left: 1.7rem;
+    padding-right: 1.7rem;
+  }
+}
+
+
+ 
